@@ -23,7 +23,7 @@ Write the four fields in this order:
 | **C — Context** | The goal, environment, and why the work matters. |
 | **A — Action** | Research, attempts, preparation, and the observed result of each action. |
 | **S — Symptom** | The exact error, barrier, or unresolved choice. For wrong behavior, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label an unconfirmed diagnosis as a hypothesis. |
-| **E — Evidence** | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. For wrong behavior, state how often it occurs and give the minimal steps that reproduce it, or say that it could not be reproduced. |
+| **E — Evidence** | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. For wrong behavior, state the observed frequency and give the minimal steps that reproduce it, or state that it could not be reproduced. |
 
 Assign severity from the current impact:
 
@@ -61,7 +61,7 @@ Symptom
 [exact error, barrier, or unresolved choice; expected and actual result, or options and recommended option]
 
 Evidence
-[quoted logs or data, version facts, or reachable artifacts; frequency and reproduction steps for wrong behavior]
+[quoted logs or data, version facts, or reachable artifacts; for wrong behavior, frequency and reproduction steps or a statement that it could not be reproduced]
 ```
 
 ## Apply CASE
@@ -71,7 +71,7 @@ Evidence
 3. Assign severity from the current impact. Do not use urgency as a substitute for impact.
 4. Write a one-line summary that tells the recipient what you need.
 5. Complete Context, Action, Symptom, and Evidence in order.
-6. When it is safe and practical, re-run the reproduction steps. Check that each evidence item substantiates a statement in the request, then send it.
+6. When it is safe and practical, re-run any reproduction steps. Check that each evidence item substantiates a statement in the request, then send it.
 
 ## Refuse when
 

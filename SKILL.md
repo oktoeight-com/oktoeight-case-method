@@ -30,7 +30,7 @@ Obtain these facts from the user or the supplied material:
 - the goal, environment, and reason the work matters;
 - the research, attempts, or preparation already completed, with the observed result of each action;
 - the exact error, barrier, or unresolved choice, with the expected and actual result for wrong behavior, or the options and the recommended option for a choice; and
-- quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom, with the frequency and any reproduction steps for wrong behavior.
+- quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom, with the observed frequency and the minimal reproduction steps, or a statement that it could not be reproduced, for wrong behavior.
 
 Do not invent missing actions, results, impact, evidence, recommended options, recipients, or channels. Ask only for the facts needed to complete or correct the record.
 
@@ -56,8 +56,8 @@ Use S1 when any S1 condition applies. Otherwise, use S2 when the blocker stops t
    - **Context:** State the goal, environment, and why the work matters.
    - **Action:** State the research, attempts, or preparation and the observed result of each action.
    - **Symptom:** State the exact error, barrier, or unresolved choice. For wrong behavior, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label an unconfirmed diagnosis as a hypothesis.
-   - **Evidence:** Quote logs or data, give relevant version facts, or identify reachable artifacts that substantiate the symptom. For wrong behavior, state how often it occurs and give the minimal steps that reproduce it, or say that it could not be reproduced.
-8. When it is safe and practical, ask the user to re-run the reproduction steps and report the result. Check each evidence item against a statement in the request. Evidence must substantiate that statement rather than repeat it as an unsupported claim.
+   - **Evidence:** Quote logs or data, give relevant version facts, or identify reachable artifacts that substantiate the symptom. For wrong behavior, state the observed frequency and give the minimal steps that reproduce it, or state that it could not be reproduced.
+8. When it is safe and practical, ask the user to re-run any reproduction steps and report the result. Check each evidence item against a statement in the request. Evidence must substantiate that statement rather than repeat it as an unsupported claim.
 9. Apply every refusal check below.
 10. Return the completed record in the output format below. It must be ready to paste into the selected channel.
 
@@ -95,7 +95,7 @@ Symptom
 [exact error, barrier, or unresolved choice; expected and actual result, or options and recommended option]
 
 Evidence
-[quoted logs or data, version facts, or reachable artifacts; frequency and reproduction steps for wrong behavior]
+[quoted logs or data, version facts, or reachable artifacts; for wrong behavior, frequency and reproduction steps or a statement that it could not be reproduced]
 ```
 
 Replace every bracketed instruction with concrete content. Keep Context, Action, Symptom, and Evidence in C/A/S/E order. Do not add response-time promises based on severity. Do not add commentary inside the record. Unless the user requests another format, return only the paste-ready record after all checks pass.

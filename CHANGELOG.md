@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
-A 1.2.0 request becomes valid by adding the expected and actual result for wrong behavior, or the recommended option for a choice.
+To upgrade a 1.2.0 record, apply the requirements below.
 
 ### Changed
 - Symptom now gives the expected and actual result for wrong behavior, lists the options and names the recommended one for a choice, and labels an unconfirmed diagnosis as a hypothesis.
