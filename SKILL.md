@@ -30,7 +30,7 @@ Obtain these facts from the user or the supplied material:
 - the goal, environment, and reason the work matters;
 - the research, attempts, or preparation already completed, with the observed result of each action;
 - the exact error, barrier, or unresolved choice, with the expected and actual result for wrong behavior, or the options and the recommended option for a choice; and
-- quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom, with the observed frequency and the minimal reproduction steps, or a statement that it could not be reproduced, for wrong behavior.
+- quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom, and, for wrong behavior, the observed frequency and the minimal reproduction steps or a statement that it could not be reproduced.
 
 Do not invent missing actions, results, impact, evidence, recommended options, recipients, or channels. Ask only for the facts needed to complete or correct the record.
 
@@ -70,7 +70,7 @@ Do not finalize or present a request as ready to send until all of these conditi
 - **Missing why:** Context does not explain why the goal matters.
 - **No action:** Action contains no research, attempt, preparation, or observed result.
 - **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice, omits the expected or actual result for wrong behavior, or names no recommended option for a choice.
-- **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact.
+- **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact, or, for wrong behavior, gives neither the observed frequency with minimal reproduction steps nor a statement that it could not be reproduced.
 - **Inflated severity:** The selected severity is higher than the current impact supports.
 
 When a condition fails, name the failed condition and ask for the specific correction. Do not fabricate a correction. If the user asks for a higher severity than the impact supports, use the supported severity or refuse to mark the request ready until the severity is corrected.

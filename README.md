@@ -80,7 +80,7 @@ Do not send the request until you correct any of these conditions:
 - **Missing why:** Context does not explain why the goal matters.
 - **No action:** Action contains no research, attempt, preparation, or observed result.
 - **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice, omits the expected or actual result for wrong behavior, or names no recommended option for a choice.
-- **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact.
+- **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact, or, for wrong behavior, gives neither the observed frequency with minimal reproduction steps nor a statement that it could not be reproduced.
 - **Inflated severity:** The selected severity is higher than the current impact supports.
 
 ## Worked example
