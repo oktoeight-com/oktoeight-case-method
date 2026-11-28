@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-28
+
+The CORE, CASE, and FAST Methods now share one version number.
+
 ### Changed
 - Aligned the recipient wording in "Use CASE when" with the template: a named person or public support destination.
 - The README now gives the same S1, S2, S3 selection order as the Agent Skill.
@@ -66,7 +70,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - "Abbreviations" reference table in README.
 - Contribution guidelines in `CONTRIBUTING.md`.
 
-[Unreleased]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/oktoeight-com/oktoeight-case-method/compare/v0.2.0...v1.0.0
