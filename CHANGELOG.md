@@ -8,7 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ### Changed
 - Aligned the recipient wording in "Use CASE when" with the template: a named person or public support destination.
-- Stated in the README that the highest applicable severity level is used, as the Agent Skill already does.
+- The README now gives the same S1, S2, S3 selection order as the Agent Skill.
+- The README template uses the same `[...]` placeholders as the Agent Skill.
 - Aligned the Related methods, Conditional routing, and worked-example currency wording with the CORE and FAST Methods.
 - Contribution rules now require `SKILL.md` to match the README.
 

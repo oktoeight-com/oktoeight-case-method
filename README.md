@@ -31,7 +31,7 @@ Assign severity from the current impact:
 - **S2:** The blocker stops the work.
 - **S3:** Work continues despite the blocker.
 
-Use the highest level that applies. Severity does not set a response time.
+Use S1 when any S1 condition applies. Otherwise, use S2 when the blocker stops the work and S3 when work continues. Severity does not set a response time.
 
 ## Required record
 
@@ -40,28 +40,28 @@ Every CASE request contains:
 - a one-line **Summary** that states the requested help, approval, or decision;
 - the **Recipient**;
 - the **Channel**;
-- the **Severity**;
+- the **Severity**; and
 - all four CASE fields.
 
 Use this template. Keep Context, Action, Symptom, and Evidence in C/A/S/E order.
 
 ```text
-Summary: <one-line request>
-Recipient: <person or public support destination>
-Channel: <email, message, ticket, or other outbound channel>
-Severity: <S1, S2, or S3>
+Summary: [one-line request]
+Recipient: [person or public support destination]
+Channel: [email, message, ticket, or other outbound channel]
+Severity: [S1, S2, or S3]
 
 Context
-<goal, environment, and why>
+[goal, environment, and why]
 
 Action
-<research, attempts, preparation, and observed results>
+[research, attempts, preparation, and observed results]
 
 Symptom
-<exact error, barrier, or unresolved choice>
+[exact error, barrier, or unresolved choice]
 
 Evidence
-<quoted logs or data, version facts, or reachable artifacts>
+[quoted logs or data, version facts, or reachable artifacts]
 ```
 
 ## Apply CASE
