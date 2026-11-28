@@ -6,14 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+A 1.2.0 request becomes valid by adding the expected and actual result for wrong behavior, or the recommended option for a choice.
+
 ### Changed
 - Symptom now gives the expected and actual result for wrong behavior, lists the options and names the recommended one for a choice, and labels an unconfirmed diagnosis as a hypothesis.
 - Evidence now gives the frequency and minimal reproduction steps for wrong behavior, or says that it could not be reproduced. The sender re-runs the steps when it is safe and practical.
 - The Vague symptom check now covers a missing expected or actual result and a missing recommended option.
 - The worked example now recommends PostgreSQL 16.
-
-### Upgrade
-- A 1.2.0 request becomes valid by adding the expected and actual result for wrong behavior, or the recommended option for a choice.
 
 ## [1.2.0] - 2026-11-28
 
