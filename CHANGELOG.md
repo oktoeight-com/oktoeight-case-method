@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Changed
+- Aligned the recipient wording in "Use CASE when" with the template: a named person or public support destination.
+- Stated in the README that the highest applicable severity level is used, as the Agent Skill already does.
+- Aligned the Related methods, Conditional routing, and worked-example currency wording with the CORE and FAST Methods.
+- Contribution rules now require `SKILL.md` to match the README.
+
+### Fixed
+- The worked example no longer claims that the SQLite restore held all 1,000 records after 37 writes failed.
+
 ## [1.1.1] - 2026-08-30
 
 ### Changed

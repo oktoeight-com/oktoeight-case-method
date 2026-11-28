@@ -102,11 +102,11 @@ Replace every bracketed instruction with concrete content. Keep Context, Action,
 
 ## Conditional routing
 
-CASE is complete and usable without any other skill. Never require a sibling skill to prepare a valid CASE request.
+CASE is complete without any other skill. Never require a sibling skill to prepare a valid CASE request.
 
-Use another installed Oktoeight skill only when its method fits the requested deliverable better:
+Route work to another installed Oktoeight skill only when its method fits the user's need better:
 
-- Use `oktoeight-core-method` when the user needs to define a bounded project before work starts and is not preparing an outbound request about a concrete blocker.
-- Use `oktoeight-fast-method` when the user needs to prepare a meeting that must produce a decision and is not preparing an outbound request about a concrete blocker.
+- If the user needs to scope, score, or prioritize a proposed project and is not preparing an outbound request about a concrete blocker, use `oktoeight-core-method`.
+- If the user needs to test whether a meeting is needed or to prepare a decision meeting and its pre-read, and is not preparing an outbound request about a concrete blocker, use `oktoeight-fast-method`.
 
-If the better-fitting sibling skill is not installed, do not pretend to run it. Explain that CASE does not apply, name the better-fitting skill, and provide no invented output from that method.
+If the better-fitting skill is not installed, do not pretend to run it or invent its output. Complete the CASE work that is in scope. Otherwise, explain why CASE does not apply and name the better-fitting method.

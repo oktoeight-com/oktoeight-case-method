@@ -6,7 +6,7 @@ CASE prepares an outbound request for help, approval, or a decision when a concr
 
 Use CASE when all of these conditions apply:
 
-- You will send the request to a named recipient through a chosen channel.
+- You will send the request to a named person or public support destination through a chosen channel.
 - You need help, approval, or a decision.
 - A specific error, barrier, or unresolved choice blocks or impedes the work.
 
@@ -31,7 +31,7 @@ Assign severity from the current impact:
 - **S2:** The blocker stops the work.
 - **S3:** Work continues despite the blocker.
 
-Severity does not set a response time.
+Use the highest level that applies. Severity does not set a response time.
 
 ## Required record
 
@@ -85,7 +85,7 @@ Do not send the request until you correct any of these conditions:
 
 ## Worked example
 
-This example uses USD, but CASE accepts any clearly stated currency.
+This example uses USD for illustration. USD is not the default. CASE accepts any clearly stated currency.
 
 ```text
 Summary: Approve PostgreSQL 16 for the reporting service so implementation can continue
@@ -103,15 +103,15 @@ Symptom
 Implementation is blocked until you approve either PostgreSQL 16 at 25 USD/month or SQLite with a reduced concurrent-write requirement.
 
 Evidence
-The SQLite result was: `37 of 1,000 writes failed: database is locked`. The PostgreSQL result was: `0 of 1,000 writes failed`. Both restored backups contained all 1,000 records. The current hosting plan lists managed PostgreSQL 16 at 25 USD/month.
+The SQLite result was: `37 of 1,000 writes failed: database is locked`. The PostgreSQL result was: `0 of 1,000 writes failed`. The PostgreSQL restore contained all 1,000 records. The SQLite restore contained the 963 committed records. The current hosting plan lists managed PostgreSQL 16 at 25 USD/month.
 ```
 
 The example is S2 because the unresolved choice stops implementation. Its evidence is present in the request and supports the decision.
 
 ## Related methods
 
-- [CORE](https://github.com/oktoeight-com/oktoeight-core-method) defines a bounded project before work starts.
-- [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) prepares a meeting that must produce a decision.
+- [CORE](https://github.com/oktoeight-com/oktoeight-core-method) scopes, scores, and prioritizes a proposed project before work starts.
+- [FAST](https://github.com/oktoeight-com/oktoeight-fast-method) tests whether a meeting is needed and prepares a decision meeting and its pre-read.
 
 ## Agent skill
 
