@@ -29,8 +29,8 @@ Obtain these facts from the user or the supplied material:
 - the current impact needed to assign S1, S2, or S3;
 - the goal, environment, and reason the work matters;
 - the research, attempts, or preparation already completed, with the observed result of each action;
-- the exact error, barrier, or unresolved choice; and
-- quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom.
+- the exact error, barrier, or unresolved choice, with the expected and actual result for wrong behaviour or the recommended option for a choice; and
+- quoted logs or data, relevant version facts, reachable artifacts, or reproduction steps that substantiate the symptom.
 
 Do not invent missing actions, results, impact, evidence, recipients, or channels. Ask only for the facts needed to complete or correct the record.
 
@@ -55,9 +55,9 @@ Use S1 when any S1 condition applies. Otherwise, use S2 when the blocker stops t
 7. Write the four fields in this exact order:
    - **Context:** State the goal, environment, and why the work matters.
    - **Action:** State the research, attempts, or preparation and the observed result of each action.
-   - **Symptom:** State the exact error, barrier, or unresolved choice.
-   - **Evidence:** Quote logs or data, give relevant version facts, or identify reachable artifacts that substantiate the symptom.
-8. Check each evidence item against a statement in the request. Evidence must substantiate that statement rather than repeat it as an unsupported claim.
+   - **Symptom:** State the exact error, barrier, or unresolved choice. For wrong behaviour, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label any diagnosis as a hypothesis.
+   - **Evidence:** Quote logs or data, give relevant version facts, or identify reachable artifacts that substantiate the symptom. For a fault, give the minimal steps that reproduce it and how often it occurs.
+8. Re-run any reproduction steps the user can run. Check each evidence item against a statement in the request. Evidence must substantiate that statement rather than repeat it as an unsupported claim.
 9. Apply every refusal check below.
 10. Return the completed record in the output format below. It must be ready to paste into the selected channel.
 
@@ -69,7 +69,7 @@ Do not finalize or present a request as ready to send until all of these conditi
 
 - **Missing why:** Context does not explain why the goal matters.
 - **No action:** Action contains no research, attempt, preparation, or observed result.
-- **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice.
+- **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice, omits the expected or actual result for wrong behaviour, or names no recommended option for a choice.
 - **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact.
 - **Inflated severity:** The selected severity is higher than the current impact supports.
 
@@ -92,10 +92,10 @@ Action
 [research, attempts, preparation, and observed results]
 
 Symptom
-[exact error, barrier, or unresolved choice]
+[exact error, barrier, or unresolved choice; expected and actual result, or recommended option]
 
 Evidence
-[quoted logs or data, version facts, or reachable artifacts]
+[quoted logs or data, version facts, reachable artifacts, or reproduction steps]
 ```
 
 Replace every bracketed instruction with concrete content. Keep Context, Action, Symptom, and Evidence in C/A/S/E order. Do not add response-time promises based on severity. Do not add commentary inside the record. Unless the user requests another format, return only the paste-ready record after all checks pass.

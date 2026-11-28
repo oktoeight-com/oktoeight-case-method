@@ -22,8 +22,8 @@ Write the four fields in this order:
 | --- | --- |
 | **C — Context** | The goal, environment, and why the work matters. |
 | **A — Action** | Research, attempts, preparation, and the observed result of each action. |
-| **S — Symptom** | The exact error, barrier, or unresolved choice. |
-| **E — Evidence** | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. |
+| **S — Symptom** | The exact error, barrier, or unresolved choice. For wrong behaviour, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label any diagnosis as a hypothesis. |
+| **E — Evidence** | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. For a fault, give the minimal steps that reproduce it and how often it occurs. |
 
 Assign severity from the current impact:
 
@@ -58,10 +58,10 @@ Action
 [research, attempts, preparation, and observed results]
 
 Symptom
-[exact error, barrier, or unresolved choice]
+[exact error, barrier, or unresolved choice; expected and actual result, or recommended option]
 
 Evidence
-[quoted logs or data, version facts, or reachable artifacts]
+[quoted logs or data, version facts, reachable artifacts, or reproduction steps]
 ```
 
 ## Apply CASE
@@ -71,7 +71,7 @@ Evidence
 3. Assign severity from the current impact. Do not use urgency as a substitute for impact.
 4. Write a one-line summary that tells the recipient what you need.
 5. Complete Context, Action, Symptom, and Evidence in order.
-6. Check that each evidence item substantiates a statement in the request, then send it.
+6. Re-run any reproduction steps, check that each evidence item substantiates a statement in the request, then send it.
 
 ## Refuse when
 
@@ -79,7 +79,7 @@ Do not send the request until you correct any of these conditions:
 
 - **Missing why:** Context does not explain why the goal matters.
 - **No action:** Action contains no research, attempt, preparation, or observed result.
-- **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice.
+- **Vague symptom:** Symptom does not name the exact error, barrier, or unresolved choice, omits the expected or actual result for wrong behaviour, or names no recommended option for a choice.
 - **Unsubstantiated evidence:** Evidence repeats a claim without quoted facts or a reachable artifact.
 - **Inflated severity:** The selected severity is higher than the current impact supports.
 
@@ -100,7 +100,7 @@ Action
 I tested SQLite 3.45 and PostgreSQL 16.4 with 1,000 writes from 20 concurrent workers. I then restored each database from its backup. SQLite returned lock errors during the write test. PostgreSQL completed both the write test and restore. I also checked the hosting plan and confirmed that PostgreSQL 16 costs 25 USD/month.
 
 Symptom
-Implementation is blocked until you approve either PostgreSQL 16 at 25 USD/month or SQLite with a reduced concurrent-write requirement.
+Implementation is blocked until you approve either PostgreSQL 16 at 25 USD/month or SQLite with a reduced concurrent-write requirement. I recommend PostgreSQL 16, because it meets the concurrent-write requirement.
 
 Evidence
 The SQLite result was: `37 of 1,000 writes failed: database is locked`. The PostgreSQL result was: `0 of 1,000 writes failed`. The PostgreSQL restore contained all 1,000 records. The SQLite restore contained the 963 committed records. The current hosting plan lists managed PostgreSQL 16 at 25 USD/month.

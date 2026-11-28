@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+- Symptom now gives the expected and actual result for wrong behaviour, names the recommended option for a choice, and labels any diagnosis as a hypothesis.
+- Evidence now gives the minimal reproduction steps for a fault and how often it occurs. The sender re-runs them before sending.
+- The Vague symptom check now covers a missing expected or actual result and a missing recommended option.
+
+### Changed
+- The worked example now recommends PostgreSQL 16.
+
 ## [1.2.0] - 2026-11-28
 
 The CORE, CASE, and FAST Methods now share one version number.
