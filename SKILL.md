@@ -1,6 +1,6 @@
 ---
 name: oktoeight-case-method
-description: Draft or review a paste-ready CASE request for help, approval, or a decision when a specific blocker exists. Use when an outbound request needs Context, Action, Symptom, Evidence, and impact-based severity.
+description: Draft or review a paste-ready CASE request for help, approval, or a decision when a concrete blocker exists. Use when an outbound request needs Context, Action, Symptom, Evidence, and impact-based severity.
 ---
 
 # CASE Method
@@ -29,7 +29,7 @@ Obtain these facts from the user or the supplied material:
 - the current impact needed to assign S1, S2, or S3;
 - the goal, environment, and reason the work matters;
 - the research, attempts, or preparation already completed, with the observed result of each action;
-- the exact error, barrier, or unresolved choice;
+- the exact error, barrier, or unresolved choice; and
 - quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom.
 
 Do not invent missing actions, results, impact, evidence, recipients, or channels. Ask only for the facts needed to complete or correct the record.

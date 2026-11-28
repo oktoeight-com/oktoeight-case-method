@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Aligned the recipient wording in "Use CASE when" with the template: a named person or public support destination.
 - The README now gives the same S1, S2, S3 selection order as the Agent Skill.
 - The README template uses the same `[...]` placeholders as the Agent Skill.
+- The Agent Skill description now says "concrete blocker", as the README does.
 - Aligned the Related methods, Conditional routing, and worked-example currency wording with the CORE and FAST Methods.
 - Contribution rules now require `SKILL.md` to match the README.
 
