@@ -16,14 +16,16 @@ Immediate safety or containment action takes precedence. Take that action first.
 
 ## The CASE framework
 
+CASE stands for Context, Action, Symptom, and Evidence.
+
 Write the four fields in this order:
 
 | Field | Include |
 | --- | --- |
-| **C — Context** | The goal, environment, and why the work matters. |
-| **A — Action** | Research, attempts, preparation, and the observed result of each action. |
-| **S — Symptom** | The exact error, barrier, or unresolved choice. For wrong behavior, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label an unconfirmed diagnosis as a hypothesis. |
-| **E — Evidence** | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. For wrong behavior, state the observed frequency and give the minimal steps that reproduce it, or state that it could not be reproduced. |
+| **C**ontext | The goal, environment, and why the work matters. |
+| **A**ction | Research, attempts, preparation, and the observed result of each action. |
+| **S**ymptom | The exact error, barrier, or unresolved choice. For wrong behavior, state the expected and the actual result. For a choice, list the options and name the one you recommend. Label an unconfirmed diagnosis as a hypothesis. |
+| **E**vidence | Quoted logs or data, relevant version facts, or reachable artifacts that substantiate the symptom. For wrong behavior, state the observed frequency and give the minimal steps that reproduce it, or state that it could not be reproduced. |
 
 Assign severity from the current impact:
 

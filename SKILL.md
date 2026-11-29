@@ -5,7 +5,7 @@ description: Draft or review a paste-ready CASE request for help, approval, or a
 
 # CASE Method
 
-Prepare a complete outbound request that a recipient can act on. Preserve the CASE field order and classify severity from current impact.
+Prepare a complete outbound request that a recipient can act on. Preserve the CASE field order and classify severity from current impact. CASE stands for Context, Action, Symptom, and Evidence.
 
 ## Invocation and scope
 
